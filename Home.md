@@ -1,3 +1,6 @@
+* Deno Cheat Sheet: https://droces.github.io/Deno-Cheat-Sheet/
+
+
 ## Development Flow
 
 In package.json is some NPM scripts, it's just an easy command runner nodejs is not actually used here.
@@ -23,3 +26,5 @@ function for each sub command class.
 CMD actions cant return a string, if the command requires a return string `throw new Resonse("string")` the file server
 is the simplest demo.
 `src/tools/filesystem.ts`
+
+
