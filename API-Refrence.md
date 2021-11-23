@@ -25,3 +25,10 @@
 ### Misc Commands
 
 - `lthn update cli` Get Lethean Blockchain binaries
+
+### Filesysytem
+
+- `lthn filesystem list --path=relative/to/lethean/usr/dir`
+- `lthn filesystem write --path=relative/to/lethean/usr/dir`
+- `lthn filesystem read --path=relative/to/lethean/usr/dir`
+- `lthn filesystem path --convert=return/or\OS\depending/file.txt`
