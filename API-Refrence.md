@@ -21,3 +21,7 @@
 - [lthn daemon wallet cli](https://github.com/letheanVPN/lthn/wiki/api-wallet-cli)
 - [lthn daemon wallet rpc](https://github.com/letheanVPN/lthn/wiki/api-wallet-rpc)
 - [lthn daemon wallet vpn](https://github.com/letheanVPN/lthn/wiki/api-wallet-vpn)
+
+### Misc Commands
+
+- `lthn update cli` Get Lethean Blockchain binaries
